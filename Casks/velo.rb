@@ -1,6 +1,6 @@
 cask "velo" do
-  version "0.1.0"
-  sha256 "c982d753fba0804df602304326be0224897f65475047d72efb477903a17e3358"
+  version "0.1.1"
+  sha256 "48e1e7f5bb6780733519999184a9339e7734d8af5dd8848d41c8773785b5d5fe"
 
   url "https://github.com/MistRipple/homebrew-tap/releases/download/velo-v#{version}/Velo-v#{version}-arm64.zip"
   name "Velo"
