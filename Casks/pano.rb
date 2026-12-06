@@ -1,6 +1,6 @@
 cask "pano" do
-  version "0.1.6"
-  sha256 "fb7128d3a4ec27fdbee867f7ce37155863048d0caa48655c2a517b337c31b10a"
+  version "0.1.7"
+  sha256 "3a6ace70eaa6a96395f4ce6c51d4d6f2ddfd8edd58a923efc966a9605098af19"
 
   url "https://github.com/MistRipple/pano-releases/releases/download/v#{version}/Pano-v#{version}-arm64.zip"
   name "Pano"
