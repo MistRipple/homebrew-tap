@@ -1,6 +1,6 @@
 cask "meno" do
-  version "0.1.0"
-  sha256 "71c6818fbeef853443931235eaf85c9ba454787b2f253710c82724c847f4918c"
+  version "0.1.1"
+  sha256 "3e37fb19cf24da825253087373ee7792fb432a5cd977e733cb949eefe7d61292"
 
   url "https://github.com/MistRipple/meno-releases/releases/download/v#{version}/Meno-v#{version}-arm64.zip"
   name "Meno"
