@@ -1,6 +1,6 @@
 cask "meno" do
-  version "0.1.6"
-  sha256 "f83edfdc277ee41549f30df3f6d4d5c78084fbe247f786449ee733cafa9fcfa7"
+  version "0.2.0"
+  sha256 "5a4f9fad3e41466ba9c3f441089b2f333d3bdbc84ba550c31216233f846c4dea"
 
   url "https://github.com/MistRipple/meno-releases/releases/download/v#{version}/Meno-v#{version}-arm64.zip"
   name "Meno"
@@ -15,6 +15,7 @@ cask "meno" do
   zap trash: [
     "~/Library/Preferences/dev.meno.app.plist",
     "~/Library/Application Support/Meno",
+    "~/Library/LaunchAgents/dev.meno.app.helper.plist",
   ]
 
   caveats <<~EOS
