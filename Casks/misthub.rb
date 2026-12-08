@@ -1,6 +1,6 @@
 cask "misthub" do
-  version "0.2.5"
-  sha256 "cbdc4565ff11fd2096a9f9bef6a1a889c2c5b1fcd67db77a71ce45d4438e5d15"
+  version "0.2.6"
+  sha256 "f1a2d134f466c654a227438d10f14f99409abd760318a2ca1cbd894924d7bf91"
 
   url "https://github.com/MistRipple/misthub-releases/releases/download/v#{version}/MistHub-v#{version}-arm64.zip"
   name "MistHub"
@@ -17,10 +17,4 @@ cask "misthub" do
     "~/Library/Preferences/dev.misthub.app.plist",
     "~/Library/Caches/dev.misthub.app",
   ]
-
-  caveats <<~EOS
-    MistHub is currently ad-hoc signed (not Apple-notarized).
-    After installing or upgrading, clear macOS quarantine before first launch:
-      xattr -dr com.apple.quarantine /Applications/MistHub.app
-  EOS
 end
