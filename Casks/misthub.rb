@@ -1,6 +1,6 @@
 cask "misthub" do
-  version "0.2.9"
-  sha256 "909e0a73a8dde068ed32947247b95e752e29267c71485ddd915da11b0ee8a5a2"
+  version "0.2.10"
+  sha256 "1d5dbbed986cdf53ff32bb1a0257ad92104472729ff2522abfc5263fb41326ab"
 
   url "https://github.com/MistRipple/misthub-releases/releases/download/v#{version}/MistHub-v#{version}-arm64.zip"
   name "MistHub"
