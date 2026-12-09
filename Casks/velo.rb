@@ -1,6 +1,6 @@
 cask "velo" do
-  version "0.1.6"
-  sha256 "3f9d507f185261b879a0011c515bcd964fc2fb2291b7a855445466a7e373a4d0"
+  version "0.1.7"
+  sha256 "842a748c54efb2e5134fdb443d5dd5dad010a24d957ab304ee31946e75331f65"
 
   url "https://github.com/MistRipple/velo-releases/releases/download/v#{version}/Velo-v#{version}-arm64.zip"
   name "Velo"
@@ -17,7 +17,7 @@ cask "velo" do
   ]
 
   caveats <<~EOS
-    Velo is currently ad-hoc signed (not Apple-notarized).
+    Velo is currently not Apple-notarized (signed with MistRipple self-signed certificate).
     After installing or upgrading, clear macOS quarantine before first launch:
       xattr -dr com.apple.quarantine /Applications/Velo.app
 
