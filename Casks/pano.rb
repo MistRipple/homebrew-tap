@@ -1,6 +1,6 @@
 cask "pano" do
-  version "0.1.12"
-  sha256 "ce2eb16327036b857ae7cf56749382f9a0257f2a32ccb60c571e4ca18866cee7"
+  version "0.1.13"
+  sha256 "bd27263d9e1bc892b405e44aea163d15b367cd92bfa62bc218891550c2e93c1c"
 
   url "https://github.com/MistRipple/pano-releases/releases/download/v#{version}/Pano-v#{version}-arm64.zip"
   name "Pano"
@@ -22,7 +22,7 @@ cask "pano" do
   ]
 
   caveats <<~EOS
-    Pano is currently ad-hoc signed (not Apple-notarized).
+    Pano is currently not Apple-notarized (signed with MistRipple self-signed certificate).
     After installing or upgrading, clear macOS quarantine before first launch:
       xattr -dr com.apple.quarantine /Applications/Pano.app
 
