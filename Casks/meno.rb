@@ -1,6 +1,6 @@
 cask "meno" do
-  version "0.3.0"
-  sha256 "6d4f86bef470f8d619419241fd579649dc1e6284c516fb2819860df958806452"
+  version "0.3.1"
+  sha256 "e5a0224ee6f9a53b0dca9652c8544f353b135a49eef3a40aeb827adabc23d12b"
 
   url "https://github.com/MistRipple/meno-releases/releases/download/v#{version}/Meno-v#{version}-arm64.zip"
   name "Meno"
@@ -19,7 +19,7 @@ cask "meno" do
   ]
 
   caveats <<~EOS
-    Meno is currently ad-hoc signed (not Apple-notarized).
+    Meno is currently not Apple-notarized (signed with MistRipple self-signed certificate).
     After installing or upgrading, clear macOS quarantine and launch Meno once
     so macOS registers the updated Finder Sync extension:
       xattr -dr com.apple.quarantine /Applications/Meno.app && open -a Meno
