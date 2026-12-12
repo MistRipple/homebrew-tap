@@ -15,6 +15,7 @@ MistRipple 原生 macOS 应用官方 Homebrew Tap 索引仓库（仅托管 Cask 
 | **Capo** | 纯 Rust 编写的原生 macOS 截图、贴图、滚动长截图与录屏套件 | [MistRipple/capo-releases](https://github.com/MistRipple/capo-releases) | `brew install --cask MistRipple/tap/capo` |
 | **Reko** | 纯 Rust 编写的原生 macOS 剪贴板历史工具，支持拼音检索与离线图片 OCR 搜字 | [MistRipple/reko-releases](https://github.com/MistRipple/reko-releases) | `brew install --cask MistRipple/tap/reko` |
 | **Zipo** | 纯 Rust 编写的原生 macOS 归档预览、智能解压与 AES-256 加密压缩工具（独立访达右键扩展） | [MistRipple/zipo-releases](https://github.com/MistRipple/zipo-releases) | `brew install --cask MistRipple/tap/zipo` |
+| **Tido** | 纯 Rust 编写的轻量级原生 macOS 磁盘空间分析与安全清理工具（零预选 + 默认废纸篓 + Ed25519 自更新） | [MistRipple/tido-releases](https://github.com/MistRipple/tido-releases) | `brew install --cask MistRipple/tap/tido` |
 
 ## 安装方式（Homebrew 7+）
 
@@ -31,6 +32,7 @@ brew trust --cask mistripple/tap/meno
 brew trust --cask mistripple/tap/capo
 brew trust --cask mistripple/tap/reko
 brew trust --cask mistripple/tap/zipo
+brew trust --cask mistripple/tap/tido
 
 # 3. 安装应用
 brew install --cask MistRipple/tap/misthub
@@ -41,6 +43,7 @@ brew install --cask MistRipple/tap/meno
 brew install --cask MistRipple/tap/capo
 brew install --cask MistRipple/tap/reko
 brew install --cask MistRipple/tap/zipo
+brew install --cask MistRipple/tap/tido
 
 # 4. 清除隔离标记（当前为免费本地签名，暂未接入 Apple 公证）
 xattr -dr com.apple.quarantine /Applications/MistHub.app
@@ -51,6 +54,7 @@ xattr -dr com.apple.quarantine /Applications/Meno.app
 xattr -dr com.apple.quarantine /Applications/Capo.app
 xattr -dr com.apple.quarantine /Applications/Reko.app
 xattr -dr com.apple.quarantine /Applications/Zipo.app
+xattr -dr com.apple.quarantine /Applications/Tido.app
 ```
 
 ## 升级
@@ -63,6 +67,7 @@ brew upgrade --cask meno && xattr -dr com.apple.quarantine /Applications/Meno.ap
 brew upgrade --cask capo && xattr -dr com.apple.quarantine /Applications/Capo.app
 brew upgrade --cask reko && xattr -dr com.apple.quarantine /Applications/Reko.app
 brew upgrade --cask zipo && xattr -dr com.apple.quarantine /Applications/Zipo.app
+brew upgrade --cask tido && xattr -dr com.apple.quarantine /Applications/Tido.app
 ```
 
 ## 卸载
@@ -75,6 +80,7 @@ brew uninstall --cask meno
 brew uninstall --cask capo
 brew uninstall --cask reko
 brew uninstall --cask zipo
+brew uninstall --cask tido
 ```
 
 > 提示：如果曾将 **Velo** 设为系统默认图片/视频打开方式，卸载前请先恢复系统默认关联（预览 / QuickTime）。
@@ -98,6 +104,7 @@ Official Homebrew Tap index for native macOS apps by MistRipple (pure Cask index
 | **Capo** | Native macOS screenshot, annotation, pin, scrolling capture & screen recorder in pure Rust | [MistRipple/capo-releases](https://github.com/MistRipple/capo-releases) | `brew install --cask MistRipple/tap/capo` |
 | **Reko** | Native macOS clipboard history manager with offline Vision OCR in pure Rust | [MistRipple/reko-releases](https://github.com/MistRipple/reko-releases) | `brew install --cask MistRipple/tap/reko` |
 | **Zipo** | Native macOS archive previewer, smart extractor & AES-256 compressor in pure Rust | [MistRipple/zipo-releases](https://github.com/MistRipple/zipo-releases) | `brew install --cask MistRipple/tap/zipo` |
+| **Tido** | Lightweight native macOS disk analyzer and safe cleanup utility in pure Rust | [MistRipple/tido-releases](https://github.com/MistRipple/tido-releases) | `brew install --cask MistRipple/tap/tido` |
 
 ### Usage (Homebrew 7+)
 
@@ -114,6 +121,7 @@ brew trust --cask mistripple/tap/meno
 brew trust --cask mistripple/tap/capo
 brew trust --cask mistripple/tap/reko
 brew trust --cask mistripple/tap/zipo
+brew trust --cask mistripple/tap/tido
 
 # 3. Install
 brew install --cask MistRipple/tap/misthub
@@ -124,6 +132,7 @@ brew install --cask MistRipple/tap/meno
 brew install --cask MistRipple/tap/capo
 brew install --cask MistRipple/tap/reko
 brew install --cask MistRipple/tap/zipo
+brew install --cask MistRipple/tap/tido
 
 # 4. Clear quarantine for ad-hoc signed builds (until Apple notarization is added)
 xattr -dr com.apple.quarantine /Applications/MistHub.app
@@ -134,6 +143,7 @@ xattr -dr com.apple.quarantine /Applications/Meno.app
 xattr -dr com.apple.quarantine /Applications/Capo.app
 xattr -dr com.apple.quarantine /Applications/Reko.app
 xattr -dr com.apple.quarantine /Applications/Zipo.app
+xattr -dr com.apple.quarantine /Applications/Tido.app
 ```
 
 ### Upgrade
@@ -146,6 +156,7 @@ brew upgrade --cask meno && xattr -dr com.apple.quarantine /Applications/Meno.ap
 brew upgrade --cask capo && xattr -dr com.apple.quarantine /Applications/Capo.app
 brew upgrade --cask reko && xattr -dr com.apple.quarantine /Applications/Reko.app
 brew upgrade --cask zipo && xattr -dr com.apple.quarantine /Applications/Zipo.app
+brew upgrade --cask tido && xattr -dr com.apple.quarantine /Applications/Tido.app
 ```
 
 ### Uninstall
@@ -158,6 +169,7 @@ brew uninstall --cask meno
 brew uninstall --cask capo
 brew uninstall --cask reko
 brew uninstall --cask zipo
+brew uninstall --cask tido
 ```
 
 > Note: If you configured **Velo** as your default image/video viewer, restore macOS defaults before uninstalling so Finder file associations do not point to a removed app.
