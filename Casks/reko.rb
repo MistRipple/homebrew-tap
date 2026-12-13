@@ -1,6 +1,6 @@
 cask "reko" do
-  version "0.1.2"
-  sha256 "51cf3e02d63ed899f89e6c237b938481e497815e7737fc05235335ba904419e9"
+  version "0.1.3"
+  sha256 "953ad0b4e27af13cd2434971f80fb85c283f481e8b3246c3c2f8d8ecc3384116"
 
   url "https://github.com/MistRipple/reko-releases/releases/download/v#{version}/Reko-v#{version}-universal.zip"
   name "Reko"
@@ -18,8 +18,7 @@ cask "reko" do
   ]
 
   caveats <<~EOS
-    Reko is currently not Apple-notarized (signed with MistRipple self-signed certificate).
-    After installing or upgrading, clear macOS quarantine before first launch:
-      xattr -dr com.apple.quarantine /Applications/Reko.app
+    Reko is signed by MistRipple and is not notarized by Apple.
+    Verify the source before allowing this app in System Settings > Privacy & Security.
   EOS
 end
