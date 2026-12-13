@@ -1,6 +1,6 @@
 cask "pano" do
-  version "0.1.15"
-  sha256 "842c785e5b7cb0e4e15101982eb432a1dfeecefbe8e29a8ce3aa9b8a6f119ba8"
+  version "0.1.16"
+  sha256 "9fca700faef5d812441e81c9c289adbbd0c2fb40f1c7e9830a0adff4222a32d3"
 
   url "https://github.com/MistRipple/pano-releases/releases/download/v#{version}/Pano-v#{version}-universal.zip"
   name "Pano"
@@ -21,10 +21,8 @@ cask "pano" do
   ]
 
   caveats <<~EOS
-    Pano is currently not Apple-notarized (signed with MistRipple self-signed certificate).
-    After installing or upgrading, clear macOS quarantine before first launch:
-      xattr -dr com.apple.quarantine /Applications/Pano.app
-
+    Pano is signed by MistRipple and is not notarized by Apple.
+    Verify the source before allowing this app in System Settings > Privacy & Security.
     Drag Pano from /Applications into your Dock to toggle Launchpad with one click.
   EOS
 end
