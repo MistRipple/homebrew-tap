@@ -1,14 +1,13 @@
 cask "capo" do
-  version "0.1.5"
-  sha256 "ac797e6e72937c7d2ddcafb47bd0a1e0068184906019947353cf90759295aee5"
+  version "0.1.6"
+  sha256 "3ab2b983cf8a27b7fbbcad13f4385cfa3c4ee4a04a0161e7148d79eaea144010"
 
-  url "https://github.com/MistRipple/capo-releases/releases/download/v#{version}/Capo-v#{version}-arm64.zip"
+  url "https://github.com/MistRipple/capo-releases/releases/download/v#{version}/Capo-v#{version}-universal.zip"
   name "Capo"
-  desc "Native macOS screenshot, annotation, pin, scrolling capture & screen recorder in pure Rust"
+  desc "Native macOS screenshot, annotation, pin, scrolling capture & screen recorder in Rust"
   homepage "https://github.com/MistRipple/capo-releases"
 
   depends_on macos: :ventura
-  depends_on arch: :arm64
 
   app "Capo.app"
 
