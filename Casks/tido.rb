@@ -1,6 +1,6 @@
 cask "tido" do
-  version "1.0.1"
-  sha256 "6b06298330f724cc3b0f6b9ca1c64af64199284990aba92868b69dcbbdf14207"
+  version "1.0.2"
+  sha256 "b98134f70ea619c83fe9473adf4f82f1655e8f39bd958bdc59ede75bcc2927a6"
 
   url "https://github.com/MistRipple/tido-releases/releases/download/v#{version}/Tido-v#{version}-universal.zip"
   name "Tido"
@@ -18,8 +18,7 @@ cask "tido" do
   ]
 
   caveats <<~EOS
-    Tido is currently not Apple-notarized (signed with MistRipple self-signed certificate).
-    After installing or upgrading, clear macOS quarantine before first launch:
-      xattr -dr com.apple.quarantine /Applications/Tido.app
+    Tido is signed by MistRipple and is not notarized by Apple.
+    Verify the source before allowing this app in System Settings > Privacy & Security.
   EOS
 end
