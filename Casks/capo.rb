@@ -1,6 +1,6 @@
 cask "capo" do
-  version "0.1.6"
-  sha256 "3ab2b983cf8a27b7fbbcad13f4385cfa3c4ee4a04a0161e7148d79eaea144010"
+  version "0.1.7"
+  sha256 "27746c23ee980f199c4adf918116461d0425d0eb86b19892ddf928cb0e7c58c8"
 
   url "https://github.com/MistRipple/capo-releases/releases/download/v#{version}/Capo-v#{version}-universal.zip"
   name "Capo"
@@ -22,12 +22,8 @@ cask "capo" do
   ]
 
   caveats <<~EOS
-    Capo is currently not Apple-notarized (signed with MistRipple self-signed certificate).
-    After installing or upgrading, clear macOS quarantine before first launch:
-      xattr -dr com.apple.quarantine /Applications/Capo.app
-
-    If upgrading from an older ad-hoc build and Screen Recording stops working,
-    uncheck and re-check Capo once in System Settings > Privacy & Security > Screen & System Audio Recording
-    (subsequent updates signed with the same certificate preserve permissions).
+    Capo is signed by MistRipple and is not notarized by Apple.
+    Verify the source before allowing this app in System Settings > Privacy & Security.
+    If upgrading from an older ad-hoc build and Screen Recording stops working, uncheck and re-check Capo once in System Settings > Privacy & Security > Screen & System Audio Recording (subsequent updates signed with the same certificate preserve permissions).
   EOS
 end
