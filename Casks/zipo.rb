@@ -1,14 +1,13 @@
 cask "zipo" do
-  version "0.1.0"
-  sha256 "dc64a6b7d6938941a34381ef9de8d04f815d36bc68e68ac0831a5e3d8f937488"
+  version "0.1.1"
+  sha256 "d58e176f29656d1843ddc4e6fc0bf33b4aa3879b85142736168efe1e0508c723"
 
-  url "https://github.com/MistRipple/zipo-releases/releases/download/v#{version}/Zipo-v#{version}-arm64.zip"
+  url "https://github.com/MistRipple/zipo-releases/releases/download/v#{version}/Zipo-v#{version}-universal.zip"
   name "Zipo"
-  desc "Native macOS archive previewer, smart extractor & AES-256 compressor in pure Rust"
+  desc "Native macOS archive previewer, smart extractor & AES-256 compressor in Rust"
   homepage "https://github.com/MistRipple/zipo-releases"
 
   depends_on macos: :ventura
-  depends_on arch: :arm64
 
   app "Zipo.app"
 
