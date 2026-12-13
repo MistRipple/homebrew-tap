@@ -1,14 +1,13 @@
 cask "pano" do
-  version "0.1.14"
-  sha256 "bad2dbebc7b3c6452878af16ba8eb725d29318f15437915eb07beed73ca96548"
+  version "0.1.15"
+  sha256 "842c785e5b7cb0e4e15101982eb432a1dfeecefbe8e29a8ce3aa9b8a6f119ba8"
 
-  url "https://github.com/MistRipple/pano-releases/releases/download/v#{version}/Pano-v#{version}-arm64.zip"
+  url "https://github.com/MistRipple/pano-releases/releases/download/v#{version}/Pano-v#{version}-universal.zip"
   name "Pano"
-  desc "Ultra-lightweight classic native macOS Launchpad in pure Rust"
+  desc "Ultra-lightweight classic native macOS Launchpad in Rust"
   homepage "https://github.com/MistRipple/pano-releases"
 
   depends_on macos: :ventura
-  depends_on arch: :arm64
 
   app "Pano.app"
 
