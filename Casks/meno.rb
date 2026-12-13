@@ -1,6 +1,6 @@
 cask "meno" do
-  version "0.3.2"
-  sha256 "59b6d8b43ce8c6a655afbb48baa89af57f732ba8d0292897e7f7937aa0bfc235"
+  version "0.3.3"
+  sha256 "02191477aeea7acad44769db063e4dc8959b6349af5da85a7ff2f3efd021f9cb"
 
   url "https://github.com/MistRipple/meno-releases/releases/download/v#{version}/Meno-v#{version}-universal.zip"
   name "Meno"
@@ -18,12 +18,8 @@ cask "meno" do
   ]
 
   caveats <<~EOS
-    Meno is currently not Apple-notarized (signed with MistRipple self-signed certificate).
-    After installing or upgrading, clear macOS quarantine and launch Meno once
-    so macOS registers the updated Finder Sync extension:
-      xattr -dr com.apple.quarantine /Applications/Meno.app && open -a Meno
-
-    If the Desktop right-click menu does not refresh immediately after enabling,
-    relaunch Finder (Option + right-click Finder in the Dock -> Relaunch).
+    Meno is signed by MistRipple and is not notarized by Apple.
+    Verify the source before allowing this app in System Settings > Privacy & Security.
+    Launch Meno once to register its Finder Sync extension. If the Desktop menu does not refresh after enabling it, relaunch Finder.
   EOS
 end
