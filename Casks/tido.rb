@@ -1,14 +1,13 @@
 cask "tido" do
-  version "1.0.0"
-  sha256 "9d7d5ec59bfbecb5b8a524bccbec363c8cd602a215f687b6f1037478f373cf4d"
+  version "1.0.1"
+  sha256 "6b06298330f724cc3b0f6b9ca1c64af64199284990aba92868b69dcbbdf14207"
 
-  url "https://github.com/MistRipple/tido-releases/releases/download/v#{version}/Tido-v#{version}-arm64.zip"
+  url "https://github.com/MistRipple/tido-releases/releases/download/v#{version}/Tido-v#{version}-universal.zip"
   name "Tido"
-  desc "Native macOS disk analyzer and cleanup utility in pure Rust"
+  desc "Native macOS disk analyzer and cleanup utility in Rust"
   homepage "https://github.com/MistRipple/tido-releases"
 
   depends_on macos: :ventura
-  depends_on arch: :arm64
 
   app "Tido.app"
 
