@@ -1,14 +1,13 @@
 cask "meno" do
-  version "0.3.1"
-  sha256 "e5a0224ee6f9a53b0dca9652c8544f353b135a49eef3a40aeb827adabc23d12b"
+  version "0.3.2"
+  sha256 "59b6d8b43ce8c6a655afbb48baa89af57f732ba8d0292897e7f7937aa0bfc235"
 
-  url "https://github.com/MistRipple/meno-releases/releases/download/v#{version}/Meno-v#{version}-arm64.zip"
+  url "https://github.com/MistRipple/meno-releases/releases/download/v#{version}/Meno-v#{version}-universal.zip"
   name "Meno"
-  desc "Native macOS Finder right-click New File menu in pure Rust"
+  desc "Native macOS Finder right-click New File menu in Rust"
   homepage "https://github.com/MistRipple/meno-releases"
 
   depends_on macos: :ventura
-  depends_on arch: :arm64
 
   app "Meno.app"
 
