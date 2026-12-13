@@ -1,14 +1,13 @@
 cask "velo" do
-  version "0.1.7"
-  sha256 "842a748c54efb2e5134fdb443d5dd5dad010a24d957ab304ee31946e75331f65"
+  version "0.1.8"
+  sha256 "05d437dd1c53074478cad309b6c15e2670de33dd6e53c89270fa812f2d03a65d"
 
-  url "https://github.com/MistRipple/velo-releases/releases/download/v#{version}/Velo-v#{version}-arm64.zip"
+  url "https://github.com/MistRipple/velo-releases/releases/download/v#{version}/Velo-v#{version}-universal.zip"
   name "Velo"
-  desc "Ultra-fast native macOS photo & video viewer in pure Rust"
+  desc "Ultra-fast native macOS photo & video viewer in Rust"
   homepage "https://github.com/MistRipple/velo-releases"
 
   depends_on macos: :ventura
-  depends_on arch: :arm64
 
   app "Velo.app"
 
