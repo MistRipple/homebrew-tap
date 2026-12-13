@@ -1,14 +1,13 @@
 cask "reko" do
-  version "0.1.1"
-  sha256 "f6844f21ca5ebac69e6a400511698f17f5c8848292ef0aa8f167db7163d6e9fb"
+  version "0.1.2"
+  sha256 "51cf3e02d63ed899f89e6c237b938481e497815e7737fc05235335ba904419e9"
 
-  url "https://github.com/MistRipple/reko-releases/releases/download/v#{version}/Reko-v#{version}-arm64.zip"
+  url "https://github.com/MistRipple/reko-releases/releases/download/v#{version}/Reko-v#{version}-universal.zip"
   name "Reko"
-  desc "Native macOS clipboard history manager with offline Vision OCR in pure Rust"
+  desc "Native macOS clipboard history manager with offline Vision OCR in Rust"
   homepage "https://github.com/MistRipple/reko-releases"
 
   depends_on macos: :ventura
-  depends_on arch: :arm64
 
   app "Reko.app"
 
