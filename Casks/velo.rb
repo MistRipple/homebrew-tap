@@ -1,6 +1,6 @@
 cask "velo" do
-  version "0.1.8"
-  sha256 "05d437dd1c53074478cad309b6c15e2670de33dd6e53c89270fa812f2d03a65d"
+  version "0.1.9"
+  sha256 "bfc47472a62113ca3e3b544320d815e0ad562121bcd9187196687131e45fbfb9"
 
   url "https://github.com/MistRipple/velo-releases/releases/download/v#{version}/Velo-v#{version}-universal.zip"
   name "Velo"
@@ -16,11 +16,8 @@ cask "velo" do
   ]
 
   caveats <<~EOS
-    Velo is currently not Apple-notarized (signed with MistRipple self-signed certificate).
-    After installing or upgrading, clear macOS quarantine before first launch:
-      xattr -dr com.apple.quarantine /Applications/Velo.app
-
-    If you set Velo as your default image/video viewer, restore macOS defaults
-    before uninstalling so Finder file associations do not point to a removed app.
+    Velo is signed by MistRipple and is not notarized by Apple.
+    Verify the source before allowing this app in System Settings > Privacy & Security.
+    If you set Velo as your default image/video viewer, restore macOS defaults before uninstalling so Finder file associations do not point to a removed app.
   EOS
 end
