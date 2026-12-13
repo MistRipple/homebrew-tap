@@ -1,6 +1,6 @@
 cask "zipo" do
-  version "0.1.1"
-  sha256 "d58e176f29656d1843ddc4e6fc0bf33b4aa3879b85142736168efe1e0508c723"
+  version "0.1.2"
+  sha256 "92952ca43083667cb73f64df325fdb9182cf3b99735a843ba5d70ce95f6ef2e4"
 
   url "https://github.com/MistRipple/zipo-releases/releases/download/v#{version}/Zipo-v#{version}-universal.zip"
   name "Zipo"
@@ -18,8 +18,7 @@ cask "zipo" do
   ]
 
   caveats <<~EOS
-    Zipo is currently not Apple-notarized (signed with MistRipple self-signed certificate).
-    After installing or upgrading, clear macOS quarantine before first launch:
-      xattr -dr com.apple.quarantine /Applications/Zipo.app && open -a Zipo
+    Zipo is signed by MistRipple and is not notarized by Apple.
+    Verify the source before allowing this app in System Settings > Privacy & Security.
   EOS
 end
