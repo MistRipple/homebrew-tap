@@ -1,6 +1,6 @@
 cask "zipo" do
-  version "0.1.2"
-  sha256 "92952ca43083667cb73f64df325fdb9182cf3b99735a843ba5d70ce95f6ef2e4"
+  version "0.1.3"
+  sha256 "99c8fba778b68080e5d3f235ab90e687c87e2d8683653db350becb8e1b762ea0"
 
   url "https://github.com/MistRipple/zipo-releases/releases/download/v#{version}/Zipo-v#{version}-universal.zip"
   name "Zipo"
