@@ -1,6 +1,6 @@
 cask "capo" do
-  version "0.1.12"
-  sha256 "0109f17d67865bd1d016311cb981753e2a894939748b58a79dcc132b74127ba6"
+  version "0.1.13"
+  sha256 "581fc1560cd234c92e735e658f9d8f86d605ca7d364d0f5c317a1cc69185904f"
 
   url "https://github.com/MistRipple/capo-releases/releases/download/v#{version}/Capo-v#{version}-universal.zip"
   name "Capo"
