@@ -1,6 +1,6 @@
 cask "reko" do
-  version "0.1.7"
-  sha256 "1fb69b068c5de75f94dd0544e6b0c7efece3ef439cdc1f9013102a25eb3e6bcc"
+  version "0.1.8"
+  sha256 "68639e97d76ad2f260034e6741d38b448cbf4fd45b171d8c956cd444f250c08d"
 
   url "https://github.com/MistRipple/reko-releases/releases/download/v#{version}/Reko-v#{version}-universal.zip"
   name "Reko"
