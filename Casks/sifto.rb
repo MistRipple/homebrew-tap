@@ -1,6 +1,6 @@
 cask "sifto" do
-  version "0.1.0"
-  sha256 "fa24b49c80a0b1c95b8c83ef1fb6c4c915ca6b196b6bd29aef7ddcfc202c3aab"
+  version "0.1.1"
+  sha256 "02006169ba366ac0748fed6de2253c0a4ed1b23fde8b3192d78316fd75502980"
 
   url "https://github.com/MistRipple/sifto-releases/releases/download/v#{version}/Sifto-v#{version}-universal.zip"
   name "Sifto"
