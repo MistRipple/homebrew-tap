@@ -1,6 +1,6 @@
 cask "tido" do
-  version "1.1.0"
-  sha256 "e64776b7b8dc601a78609d93a8d398aea5f55eb8ecc4d1f6954eb1d0a0ef4d4a"
+  version "1.1.1"
+  sha256 "724d1e6fd32eaf989eaff25272b544f27543a4288f938e703a3ae0949d83afa4"
 
   url "https://github.com/MistRipple/tido-releases/releases/download/v#{version}/Tido-v#{version}-universal.zip"
   name "Tido"
